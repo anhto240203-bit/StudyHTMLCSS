@@ -1,0 +1,33 @@
+header{
+    background: #a86e6e;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header nav ul{
+    list-style: none;
+    margin: 0;
+    display: flex;
+    padding: 0;
+}
+header nav li{
+    margin-left: 20px
+}
+header h1{
+    margin: 0;
+    font-size: 24px;
+}
+header nav a{
+    text-decoration: none;
+    color: white;
+    margin: 0 10px;
+    font-weight: bold;
+    padding: 10px;
+    border: 1px solid black;
+}
+header nav a:hover{
+    text-decoration: underline;
+    color: #333;
+}
